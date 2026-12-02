@@ -12,11 +12,11 @@
 [9/15] Santos FC vs Botafogo FR analiz olundu
 [10/15] CR Vasco da Gama vs EC Vitória analiz olundu
 --- la_liga (PD) yoxlanılır ---
-[11/15] RCD Espanyol de Barcelona vs Getafe CF analiz olundu
-[12/15] Real Sociedad de Fútbol vs Real Madrid CF analiz olundu
-[13/15] FC Barcelona vs Club Atlético de Madrid analiz olundu
-[14/15] Deportivo Alavés vs RCD Espanyol de Barcelona analiz olundu
-[15/15] Real Racing Club de Santander vs RC Deportivo La Coruña analiz olundu
+[11/15] Real Sociedad de Fútbol vs Real Madrid CF analiz olundu
+[12/15] FC Barcelona vs Club Atlético de Madrid analiz olundu
+[13/15] Deportivo Alavés vs RCD Espanyol de Barcelona analiz olundu
+[14/15] Real Racing Club de Santander vs RC Deportivo La Coruña analiz olundu
+[15/15] Rayo Vallecano de Madrid vs Levante UD analiz olundu
 MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
 📅 <b>Günün Top 5 Seçimi</b>
 <i>(Statistik modelin ən yüksək ehtimal verdiyi matçlar — zəmanət deyil, ehtimaldır)</i>
