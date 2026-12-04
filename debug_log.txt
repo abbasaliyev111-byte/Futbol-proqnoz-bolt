@@ -7,17 +7,18 @@ Bugün matç yoxdur.
 [2/15] Real Racing Club de Santander vs RC Deportivo La Coruña analiz olundu
 [3/15] Rayo Vallecano de Madrid vs Levante UD analiz olundu
 [4/15] Villarreal CF vs Real Sociedad de Fútbol analiz olundu
-[5/15] FC Barcelona vs RC Celta de Vigo analiz olundu
-[6/15] CA Osasuna vs Elche CF analiz olundu
-[7/15] Athletic Club vs Real Madrid CF analiz olundu
-[8/15] Getafe CF vs Valencia CF analiz olundu
-[9/15] Club Atlético de Madrid vs Real Betis Balompié analiz olundu
-[10/15] Sevilla FC vs Málaga CF analiz olundu
-[11/15] Rayo Vallecano de Madrid vs Athletic Club analiz olundu
-[12/15] Elche CF vs Sevilla FC analiz olundu
-[13/15] Levante UD vs Deportivo Alavés analiz olundu
-[14/15] Villarreal CF vs Rayo Vallecano de Madrid analiz olundu
-[15/15] Málaga CF vs FC Barcelona analiz olundu
+Statistika xətası (FC Barcelona vs RC Celta de Vigo): 429 Client Error:  for url: https://api.football-data.org/v4/teams/558/matches?status=FINISHED&limit=5
+[5/15] CA Osasuna vs Elche CF analiz olundu
+[6/15] Athletic Club vs Real Madrid CF analiz olundu
+[7/15] Getafe CF vs Valencia CF analiz olundu
+[8/15] Club Atlético de Madrid vs Real Betis Balompié analiz olundu
+[9/15] Sevilla FC vs Málaga CF analiz olundu
+[10/15] Rayo Vallecano de Madrid vs Athletic Club analiz olundu
+[11/15] Elche CF vs Sevilla FC analiz olundu
+[12/15] Levante UD vs Deportivo Alavés analiz olundu
+[13/15] Villarreal CF vs Rayo Vallecano de Madrid analiz olundu
+[14/15] Málaga CF vs FC Barcelona analiz olundu
+[15/15] Real Betis Balompié vs Real Racing Club de Santander analiz olundu
 MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
 📅 <b>Günün Top 5 Seçimi</b>
 <i>(Statistik modelin ən yüksək ehtimal verdiyi matçlar — zəmanət deyil, ehtimaldır)</i>
@@ -27,25 +28,25 @@ MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
    Gözlənilən qol: 1.1-5.33 | Ən ehtimallı skor: 1-5
    O/U 2.5: 66.7%/4.5% | BTTS: 47.3%/23.9%
 
-<b>2. FC Barcelona vs RC Celta de Vigo</b> [la_liga]
-   👉 Ev sahibi qalib (91.2%)
-   Gözlənilən qol: 3.43-0.4 | Ən ehtimallı skor: 3-0
-   O/U 2.5: 67.6%/26.3% | BTTS: 29.9%/64.0%
-
-<b>3. Real Racing Club de Santander vs RC Deportivo La Coruña</b> [la_liga]
+<b>2. Real Racing Club de Santander vs RC Deportivo La Coruña</b> [la_liga]
    👉 Ev sahibi qalib (76.2%)
    Gözlənilən qol: 3.07-1.07 | Ən ehtimallı skor: 3-1
    O/U 2.5: 74.4%/21.9% | BTTS: 60.1%/36.2%
 
-<b>4. Athletic Club vs Real Madrid CF</b> [la_liga]
+<b>3. Athletic Club vs Real Madrid CF</b> [la_liga]
    👉 Qonaq qalib (69.8%)
    Gözlənilən qol: 1.35-3.0 | Ən ehtimallı skor: 1-2
    O/U 2.5: 77.5%/19.1% | BTTS: 67.8%/28.8%
 
-<b>5. Sevilla FC vs Málaga CF</b> [la_liga]
+<b>4. Sevilla FC vs Málaga CF</b> [la_liga]
    👉 Ev sahibi qalib (64.4%)
    Gözlənilən qol: 2.45-1.2 | Ən ehtimallı skor: 2-1
    O/U 2.5: 69.3%/29.3% | BTTS: 62.9%/35.7%
+
+<b>5. Rayo Vallecano de Madrid vs Athletic Club</b> [la_liga]
+   👉 Qonaq qalib (63.4%)
+   Gözlənilən qol: 0.74-1.83 | Ən ehtimallı skor: 0-1
+   O/U 2.5: 47.1%/52.6% | BTTS: 43.6%/56.1%
 
 ⚠️ Heç bir proqnoz 100% deyil. Məsuliyyətli oyna.
 ⚠️ Telegram-a göndərilmədi.
