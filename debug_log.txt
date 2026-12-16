@@ -21,152 +21,45 @@ Statistika xətası (Villarreal CF vs Sevilla FC): 429 Client Error: Too Many Re
 Statistika xətası (Real Madrid CF vs Getafe CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/86/matches?status=FINISHED&limit=5
 Statistika xətası (Real Racing Club de Santander vs Athletic Club): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/5335/matches?status=FINISHED&limit=5
 Statistika xətası (Málaga CF vs Elche CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/84/matches?status=FINISHED&limit=5
-Statistika xətası (RC Celta de Vigo vs RC Deportivo La Coruña): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/558/matches?status=FINISHED&limit=5
-Statistika xətası (Real Betis Balompié vs Deportivo Alavés): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/90/matches?status=FINISHED&limit=5
-Statistika xətası (Athletic Club vs Villarreal CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/77/matches?status=FINISHED&limit=5
-Statistika xətası (Elche CF vs Getafe CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/285/matches?status=FINISHED&limit=5
-Statistika xətası (Real Madrid CF vs Levante UD): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/86/matches?status=FINISHED&limit=5
-Statistika xətası (CA Osasuna vs FC Barcelona): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/79/matches?status=FINISHED&limit=5
-Statistika xətası (RC Deportivo La Coruña vs Rayo Vallecano de Madrid): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/560/matches?status=FINISHED&limit=5
-[5/15] Club Atlético de Madrid vs Real Racing Club de Santander analiz olundu
-[6/15] Deportivo Alavés vs Real Sociedad de Fútbol analiz olundu
-[7/15] Sevilla FC vs RC Celta de Vigo analiz olundu
-[8/15] RCD Espanyol de Barcelona vs Real Betis Balompié analiz olundu
-[9/15] Valencia CF vs Málaga CF analiz olundu
-[10/15] Málaga CF vs Real Madrid CF analiz olundu
-[11/15] FC Barcelona vs Elche CF analiz olundu
-[12/15] Villarreal CF vs Deportivo Alavés analiz olundu
-[13/15] Real Racing Club de Santander vs CA Osasuna analiz olundu
-[14/15] Levante UD vs RCD Espanyol de Barcelona analiz olundu
-[15/15] RC Celta de Vigo vs Valencia CF analiz olundu
+[5/15] RC Celta de Vigo vs RC Deportivo La Coruña analiz olundu
+[6/15] Real Betis Balompié vs Deportivo Alavés analiz olundu
+[7/15] Athletic Club vs Villarreal CF analiz olundu
+[8/15] Elche CF vs Getafe CF analiz olundu
+[9/15] Real Madrid CF vs Levante UD analiz olundu
+[10/15] CA Osasuna vs FC Barcelona analiz olundu
+[11/15] RC Deportivo La Coruña vs Rayo Vallecano de Madrid analiz olundu
+[12/15] Club Atlético de Madrid vs Real Racing Club de Santander analiz olundu
+[13/15] Deportivo Alavés vs Real Sociedad de Fútbol analiz olundu
+[14/15] Sevilla FC vs RC Celta de Vigo analiz olundu
+[15/15] RCD Espanyol de Barcelona vs Real Betis Balompié analiz olundu
 MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
 📅 <b>Günün Top 5 Seçimi</b>
 <i>(Statistik modelin ən yüksək ehtimal verdiyi matçlar — zəmanət deyil, ehtimaldır)</i>
 
-<b>1. Málaga CF vs Real Madrid CF</b> [la_liga]
-   👉 Qonaq qalib (98.9%)
-   Gözlənilən qol: 0.77-9.5 | Ən ehtimallı skor: 0-6
-   O/U 2.5: 16.3%/0.2% | BTTS: 8.8%/7.7%
-
-<b>2. FC Barcelona vs Real Sociedad de Fútbol</b> [la_liga]
+<b>1. FC Barcelona vs Real Sociedad de Fútbol</b> [la_liga]
    👉 Ev sahibi qalib (97.7%)
    Gözlənilən qol: 8.16-0.93 | Ən ehtimallı skor: 6-0
    O/U 2.5: 28.9%/0.6% | BTTS: 17.9%/11.6%
 
-<b>3. FC Barcelona vs Elche CF</b> [la_liga]
-   👉 Ev sahibi qalib (96.1%)
-   Gözlənilən qol: 4.66-0.4 | Ən ehtimallı skor: 4-0
-   O/U 2.5: 69.0%/12.0% | BTTS: 26.4%/54.6%
+<b>2. CA Osasuna vs FC Barcelona</b> [la_liga]
+   👉 Qonaq qalib (93.4%)
+   Gözlənilən qol: 0.61-4.43 | Ən ehtimallı skor: 0-4
+   O/U 2.5: 71.9%/12.1% | BTTS: 37.9%/46.0%
 
-<b>4. Valencia CF vs Málaga CF</b> [la_liga]
-   👉 Ev sahibi qalib (86.7%)
-   Gözlənilən qol: 4.08-1.0 | Ən ehtimallı skor: 4-0
-   O/U 2.5: 76.3%/11.8% | BTTS: 54.6%/33.5%
+<b>3. Real Madrid CF vs Levante UD</b> [la_liga]
+   👉 Ev sahibi qalib (87.1%)
+   Gözlənilən qol: 4.14-1.0 | Ən ehtimallı skor: 4-0
+   O/U 2.5: 76.1%/11.3% | BTTS: 54.2%/33.2%
 
-<b>5. Sevilla FC vs RC Celta de Vigo</b> [la_liga]
+<b>4. Sevilla FC vs RC Celta de Vigo</b> [la_liga]
    👉 Ev sahibi qalib (86.0%)
    Gözlənilən qol: 3.04-0.53 | Ən ehtimallı skor: 3-0
    O/U 2.5: 65.6%/30.8% | BTTS: 37.9%/58.6%
 
+<b>5. CA Osasuna vs Villarreal CF</b> [la_liga]
+   👉 Qonaq qalib (82.1%)
+   Gözlənilən qol: 0.61-2.8 | Ən ehtimallı skor: 0-2
+   O/U 2.5: 63.8%/33.7% | BTTS: 41.9%/55.6%
+
 ⚠️ Heç bir proqnoz 100% deyil. Məsuliyyətli oyna.
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 878, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 455, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1054, in _create
-    self.do_handshake()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1332, in do_handshake
-    self._sslobj.do_handshake()
-ConnectionResetError: [Errno 104] Connection reset by peer
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 510, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/util.py", line 38, in reraise
-    raise value.with_traceback(tb)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 878, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
-    ssl_sock = ssl_wrap_socket(
-               ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
-    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
-    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 455, in wrap_socket
-    return self.sslsocket_class._create(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1054, in _create
-    self.do_handshake()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1332, in do_handshake
-    self._sslobj.do_handshake()
-urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/Futbol-proqnoz-bolt/Futbol-proqnoz-bolt/daily_run.py", line 121, in <module>
-    run()
-  File "/home/runner/work/Futbol-proqnoz-bolt/Futbol-proqnoz-bolt/daily_run.py", line 113, in run
-    sent = send_telegram_message(TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, message)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Futbol-proqnoz-bolt/Futbol-proqnoz-bolt/telegram_sender.py", line 21, in send_telegram_message
-    resp = requests.post(url, json=payload, timeout=15)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 134, in post
-    return request("post", url, data=data, json=json, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 71, in request
-    return session.request(method=method, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send
-    raise ConnectionError(err, request=request)
-requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+⚠️ Telegram-a göndərilmədi.
