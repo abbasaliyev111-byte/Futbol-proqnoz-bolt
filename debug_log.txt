@@ -25,19 +25,17 @@ Statistika xətası (RC Celta de Vigo vs RC Deportivo La Coruña): 429 Client Er
 Statistika xətası (Real Betis Balompié vs Deportivo Alavés): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/90/matches?status=FINISHED&limit=5
 Statistika xətası (Elche CF vs Getafe CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/285/matches?status=FINISHED&limit=5
 Statistika xətası (Club Atlético de Madrid vs Real Racing Club de Santander): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/78/matches?status=FINISHED&limit=5
-Statistika xətası (RC Deportivo La Coruña vs Rayo Vallecano de Madrid): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/560/matches?status=FINISHED&limit=5
-Statistika xətası (Valencia CF vs Málaga CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/95/matches?status=FINISHED&limit=5
-[5/15] Real Madrid CF vs Levante UD analiz olundu
-[6/15] Deportivo Alavés vs Real Sociedad de Fútbol analiz olundu
-[7/15] RCD Espanyol de Barcelona vs Real Betis Balompié analiz olundu
-[8/15] Athletic Club vs Villarreal CF analiz olundu
-[9/15] CA Osasuna vs FC Barcelona analiz olundu
-[10/15] Sevilla FC vs RC Celta de Vigo analiz olundu
-[11/15] Málaga CF vs Real Madrid CF analiz olundu
-[12/15] FC Barcelona vs Elche CF analiz olundu
-[13/15] Villarreal CF vs Deportivo Alavés analiz olundu
-[14/15] Real Racing Club de Santander vs CA Osasuna analiz olundu
-[15/15] Levante UD vs RCD Espanyol de Barcelona analiz olundu
+[5/15] RC Deportivo La Coruña vs Rayo Vallecano de Madrid analiz olundu
+[6/15] Valencia CF vs Málaga CF analiz olundu
+[7/15] Real Madrid CF vs Levante UD analiz olundu
+[8/15] Deportivo Alavés vs Real Sociedad de Fútbol analiz olundu
+[9/15] RCD Espanyol de Barcelona vs Real Betis Balompié analiz olundu
+[10/15] Athletic Club vs Villarreal CF analiz olundu
+[11/15] CA Osasuna vs FC Barcelona analiz olundu
+[12/15] Sevilla FC vs RC Celta de Vigo analiz olundu
+[13/15] Málaga CF vs Real Madrid CF analiz olundu
+[14/15] FC Barcelona vs Elche CF analiz olundu
+[15/15] Villarreal CF vs Deportivo Alavés analiz olundu
 MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
 📅 <b>Günün Top 5 Seçimi</b>
 <i>(Statistik modelin ən yüksək ehtimal verdiyi matçlar — zəmanət deyil, ehtimaldır)</i>
