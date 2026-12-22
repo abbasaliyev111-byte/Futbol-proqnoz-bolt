@@ -3,11 +3,10 @@
 --- brasileirao (BSA) yoxlanılır ---
 Bugün matç yoxdur.
 --- la_liga (PD) yoxlanılır ---
-[1/15] Athletic Club vs Real Betis Balompié analiz olundu
-[2/15] Rayo Vallecano de Madrid vs Club Atlético de Madrid analiz olundu
-[3/15] Levante UD vs Valencia CF analiz olundu
-[4/15] Real Sociedad de Fútbol vs CA Osasuna analiz olundu
-Statistika xətası (RCD Espanyol de Barcelona vs FC Barcelona): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/80/matches?status=FINISHED&limit=5
+[1/15] Rayo Vallecano de Madrid vs Club Atlético de Madrid analiz olundu
+[2/15] Levante UD vs Valencia CF analiz olundu
+[3/15] Real Sociedad de Fútbol vs CA Osasuna analiz olundu
+[4/15] RCD Espanyol de Barcelona vs FC Barcelona analiz olundu
 Statistika xətası (Villarreal CF vs Sevilla FC): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/94/matches?status=FINISHED&limit=5
 Statistika xətası (Real Madrid CF vs Getafe CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/86/matches?status=FINISHED&limit=5
 Statistika xətası (Real Racing Club de Santander vs Athletic Club): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/5335/matches?status=FINISHED&limit=5
@@ -49,20 +48,20 @@ MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
    Gözlənilən qol: 4.17-0.3 | Ən ehtimallı skor: 4-0
    O/U 2.5: 69.4%/17.7% | BTTS: 22.2%/64.9%
 
-<b>3. Rayo Vallecano de Madrid vs Sevilla FC</b> [la_liga]
+<b>3. Getafe CF vs Athletic Club</b> [la_liga]
+   👉 Qonaq qalib (94.4%)
+   Gözlənilən qol: 0.18-3.47 | Ən ehtimallı skor: 0-3
+   O/U 2.5: 64.3%/29.4% | BTTS: 15.2%/78.5%
+
+<b>4. Rayo Vallecano de Madrid vs Sevilla FC</b> [la_liga]
    👉 Qonaq qalib (94.1%)
    Gözlənilən qol: 0.74-5.0 | Ən ehtimallı skor: 0-4
    O/U 2.5: 68.7%/7.5% | BTTS: 39.4%/36.9%
 
-<b>4. Getafe CF vs Athletic Club</b> [la_liga]
-   👉 Qonaq qalib (91.4%)
-   Gözlənilən qol: 0.18-2.93 | Ən ehtimallı skor: 0-2
-   O/U 2.5: 57.2%/39.7% | BTTS: 15.4%/81.6%
-
 <b>5. Real Madrid CF vs Real Betis Balompié</b> [la_liga]
-   👉 Ev sahibi qalib (85.1%)
-   Gözlənilən qol: 3.65-0.9 | Ən ehtimallı skor: 3-0
-   O/U 2.5: 75.4%/16.8% | BTTS: 53.2%/39.1%
+   👉 Ev sahibi qalib (92.4%)
+   Gözlənilən qol: 4.69-0.8 | Ən ehtimallı skor: 4-0
+   O/U 2.5: 71.7%/8.9% | BTTS: 43.9%/36.7%
 
 ⚠️ Heç bir proqnoz 100% deyil. Məsuliyyətli oyna.
 ⚠️ Telegram-a göndərilmədi.
