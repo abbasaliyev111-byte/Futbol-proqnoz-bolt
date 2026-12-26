@@ -26,55 +26,45 @@ Statistika xətası (Sevilla FC vs RC Celta de Vigo): 429 Client Error: Too Many
 Statistika xətası (Málaga CF vs Real Madrid CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/84/matches?status=FINISHED&limit=5
 Statistika xətası (FC Barcelona vs Elche CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/81/matches?status=FINISHED&limit=5
 Statistika xətası (Villarreal CF vs Deportivo Alavés): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/94/matches?status=FINISHED&limit=5
-Statistika xətası (Real Racing Club de Santander vs CA Osasuna): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/5335/matches?status=FINISHED&limit=5
-Statistika xətası (Levante UD vs RCD Espanyol de Barcelona): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/88/matches?status=FINISHED&limit=5
-Statistika xətası (RC Celta de Vigo vs Valencia CF): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/558/matches?status=FINISHED&limit=5
-Statistika xətası (Getafe CF vs Athletic Club): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/82/matches?status=FINISHED&limit=5
-Statistika xətası (Rayo Vallecano de Madrid vs Sevilla FC): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/87/matches?status=FINISHED&limit=5
-Statistika xətası (Real Betis Balompié vs RC Deportivo La Coruña): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/90/matches?status=FINISHED&limit=5
-Statistika xətası (Club Atlético de Madrid vs Real Sociedad de Fútbol): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/78/matches?status=FINISHED&limit=5
-Statistika xətası (Real Madrid CF vs Real Betis Balompié): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/86/matches?status=FINISHED&limit=5
-Statistika xətası (Getafe CF vs CA Osasuna): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/82/matches?status=FINISHED&limit=5
-Statistika xətası (Valencia CF vs Sevilla FC): 429 Client Error: Too Many Requests for url: https://api.football-data.org/v4/teams/95/matches?status=FINISHED&limit=5
-[5/15] Elche CF vs Rayo Vallecano de Madrid analiz olundu
-[6/15] Deportivo Alavés vs FC Barcelona analiz olundu
-[7/15] Real Sociedad de Fútbol vs Málaga CF analiz olundu
-[8/15] Real Racing Club de Santander vs RC Celta de Vigo analiz olundu
-[9/15] Athletic Club vs Levante UD analiz olundu
-[10/15] RCD Espanyol de Barcelona vs Villarreal CF analiz olundu
-[11/15] RC Deportivo La Coruña vs Club Atlético de Madrid analiz olundu
-[12/15] Real Betis Balompié vs Elche CF analiz olundu
-[13/15] Rayo Vallecano de Madrid vs Real Madrid CF analiz olundu
-[14/15] Club Atlético de Madrid vs RCD Espanyol de Barcelona analiz olundu
-[15/15] RC Celta de Vigo vs Getafe CF analiz olundu
+[5/15] Real Racing Club de Santander vs CA Osasuna analiz olundu
+[6/15] Levante UD vs RCD Espanyol de Barcelona analiz olundu
+[7/15] RC Celta de Vigo vs Valencia CF analiz olundu
+[8/15] Getafe CF vs Athletic Club analiz olundu
+[9/15] Rayo Vallecano de Madrid vs Sevilla FC analiz olundu
+[10/15] Real Betis Balompié vs RC Deportivo La Coruña analiz olundu
+[11/15] Club Atlético de Madrid vs Real Sociedad de Fútbol analiz olundu
+[12/15] Real Madrid CF vs Real Betis Balompié analiz olundu
+[13/15] Getafe CF vs CA Osasuna analiz olundu
+[14/15] Valencia CF vs Sevilla FC analiz olundu
+[15/15] Elche CF vs Rayo Vallecano de Madrid analiz olundu
 MAX_TOTAL_MATCHES (15) limitinə çatdı, dayandırılır.
 📅 <b>Günün Top 5 Seçimi</b>
 <i>(Statistik modelin ən yüksək ehtimal verdiyi matçlar — zəmanət deyil, ehtimaldır)</i>
 
-<b>1. Rayo Vallecano de Madrid vs Real Madrid CF</b> [la_liga]
-   👉 Qonaq qalib (97.0%)
-   Gözlənilən qol: 0.55-5.67 | Ən ehtimallı skor: 0-5
-   O/U 2.5: 60.7%/5.3% | BTTS: 27.8%/38.1%
+<b>1. Getafe CF vs Athletic Club</b> [la_liga]
+   👉 Qonaq qalib (94.4%)
+   Gözlənilən qol: 0.18-3.47 | Ən ehtimallı skor: 0-3
+   O/U 2.5: 64.3%/29.4% | BTTS: 15.2%/78.5%
 
-<b>2. Deportivo Alavés vs FC Barcelona</b> [la_liga]
-   👉 Qonaq qalib (84.3%)
-   Gözlənilən qol: 1.1-3.97 | Ən ehtimallı skor: 1-3
-   O/U 2.5: 77.4%/11.9% | BTTS: 58.4%/30.9%
+<b>2. Rayo Vallecano de Madrid vs Sevilla FC</b> [la_liga]
+   👉 Qonaq qalib (94.1%)
+   Gözlənilən qol: 0.74-5.0 | Ən ehtimallı skor: 0-4
+   O/U 2.5: 68.7%/7.5% | BTTS: 39.4%/36.9%
 
-<b>3. Athletic Club vs Levante UD</b> [la_liga]
-   👉 Ev sahibi qalib (83.0%)
-   Gözlənilən qol: 3.99-1.2 | Ən ehtimallı skor: 3-1
-   O/U 2.5: 78.1%/11.0% | BTTS: 60.9%/28.1%
+<b>3. Real Madrid CF vs Real Betis Balompié</b> [la_liga]
+   👉 Ev sahibi qalib (92.4%)
+   Gözlənilən qol: 4.69-0.8 | Ən ehtimallı skor: 4-0
+   O/U 2.5: 71.7%/8.9% | BTTS: 43.9%/36.7%
 
-<b>4. RC Deportivo La Coruña vs Club Atlético de Madrid</b> [la_liga]
-   👉 Qonaq qalib (81.3%)
-   Gözlənilən qol: 1.69-4.77 | Ən ehtimallı skor: 1-4
-   O/U 2.5: 74.9%/4.5% | BTTS: 64.0%/15.4%
+<b>4. RC Celta de Vigo vs Valencia CF</b> [la_liga]
+   👉 Qonaq qalib (79.2%)
+   Gözlənilən qol: 0.61-2.57 | Ən ehtimallı skor: 0-2
+   O/U 2.5: 60.0%/38.4% | BTTS: 41.6%/56.8%
 
-<b>5. Levante UD vs Valencia CF</b> [la_liga]
-   👉 Qonaq qalib (68.6%)
-   Gözlənilən qol: 0.92-2.33 | Ən ehtimallı skor: 0-2
-   O/U 2.5: 62.1%/36.9% | BTTS: 53.7%/45.3%
+<b>5. Club Atlético de Madrid vs Real Sociedad de Fútbol</b> [la_liga]
+   👉 Ev sahibi qalib (78.9%)
+   Gözlənilən qol: 4.72-1.83 | Ən ehtimallı skor: 4-1
+   O/U 2.5: 75.8%/4.1% | BTTS: 66.4%/13.6%
 
 ⚠️ Heç bir proqnoz 100% deyil. Məsuliyyətli oyna.
 ⚠️ Telegram-a göndərilmədi.
